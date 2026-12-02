@@ -2,6 +2,18 @@
 
 > 本文件仅记录经过脱敏审核、沉淀为通用工程与协作实践的里程碑更新。内部业务细节、服务器地址与私有配置不入本库。
 
+## [v1.3] - 2026-12-02
+
+### 新增（防上下文腐烂专题与开箱模板包）
+- **新增 [06-context-hygiene-and-project-mgmt.md](./06-context-hygiene-and-project-mgmt.md)**：
+  - 系统拆解长线程“混线串台 / 上下文压缩失忆 / 文件型腐烂”三大根因；
+  - 给出 **4 个必须立刻「换班 / 开新窗」的硬红灯**、**L1/L2/L3 三层上下文瘦身法**（常驻规则 ≤ 150 行、单线状态卡 ≤ 60 行、拍板只留 5–8 条、冷归档按需查阅）与 **「看全局 → 一窗一事 → 换班」三步日常闭环**；
+  - 沉淀实战中验证的 **4 条防台账滞后原则**（脚本自动汇总总表禁止手改、禁止硬编码动态版本号、主从状态台账超 24h 自动滞后告警、可选 `SessionStart`/`PreToolUse` 钩子加固）。
+- **新增 [templates/](./templates/README.md) 开箱即用极简模板包（Starter Kit）**：提供可直接复制使用的 `AGENTS.md`、`decisions.md`、`line_state.md`、`pending_changes.md`、`task_card.md` 及 `global-radar` / `task-dispatch` / `shift-handoff` 三个口令技能样板。
+- **升级 [05-solo-quickstart.md](./05-solo-quickstart.md)**：将一键搭建提示词与 `templates/`、4 个换班红灯及文件瘦身规范联动，降低轻模型建出冗余流水账的概率。
+
+---
+
 ## [v1.2] - 2026-11-30
 
 ### 核心突破（大幅提升日常体感与运行稳定性）

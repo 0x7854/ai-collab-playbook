@@ -1,4 +1,4 @@
-# AI 协作方法论与工程实践样板库（v1.2）
+# AI 协作方法论与工程实践样板库（v1.3）
 
 > **定位**：小团队 AI-to-AI 协作与人机分工的**脱敏参考教材**。  
 > **适用对象**：希望让多个人、多个不同 AI 工具（Claude Code / Codex / Amp / Gemini 等）低成本、安全、可审计地协同工作的工程与业务团队；也提供零服务器的纯单机极简起步版。
@@ -30,6 +30,8 @@
 | [03-collab-protocol.md](./03-collab-protocol.md) | `COLLAB_PROTOCOL` 协作协议：**单边自适应接球**、5 标签状态机、6 轮熔断与两段式发言模板 | 需要对接双方 AI 的每一个协作仓库 |
 | [04-onboarding-and-dispatch.md](./04-onboarding-and-dispatch.md) | 10 分钟接入新项目 SOP + **GUI 与无头 CLI 分流派单** +「脱敏样板库 + 审批卡片」分享模式 | 负责建新库、派活与沉淀经验的管理者 |
 | [05-solo-quickstart.md](./05-solo-quickstart.md) | **纯单机零服务器极简版**（1 个总控 + N 个专场、三口令 `看全局/派活/换班` 与一键搭建提示词） | 刚切换 AI 工具、不搭服务器的教研/业务个人用户 |
+| [06-context-hygiene-and-project-mgmt.md](./06-context-hygiene-and-project-mgmt.md) | **防上下文腐烂与多线项目治理实战**（4 个换班红灯、L1/L2/L3 上下文瘦身法、防台账滞后原则） | 经常在长线程里越聊越乱、想把个人多线项目管理稳的人 |
+| [templates/](./templates/README.md) | **开箱即用极简模板包（Starter Kit）**（`AGENTS.md`、状态卡、拍板表、待合入队列与三口令技能） | 希望直接照抄最小骨架、避免 AI 生成臃肿流水账的使用者 |
 | [CHANGELOG.md](./CHANGELOG.md) | **公开版本更新日志**（记录跨版本沉淀的通用架构与体验突破） | 关注每次重大方法论演进的协作者 |
 
 ---
@@ -38,6 +40,6 @@
 
 如果你今天刚想照着搭，**不要一上来就写全套网关、数据库代理和审批卡片**，按下面 3 步先跑通闭环：
 
-1. **纯单机起步**（0 代码、0 服务器）：先按 [05-solo-quickstart.md](./05-solo-quickstart.md) 用本地 Markdown + 三口令跑顺个人工作流；
+1. **纯单机防上下文腐烂起步**（0 代码、0 服务器）：先读 [05-solo-quickstart.md](./05-solo-quickstart.md) + [06-context-hygiene-and-project-mgmt.md](./06-context-hygiene-and-project-mgmt.md)，直接照 [templates/](./templates/README.md) 建好个人总控目录与三口令，跑顺“看全局 / 派活 / 换班”；
 2. **多人对接起步**：建 1 个 0 元 GitHub 免费私有仓库，放进 [03-collab-protocol.md](./03-collab-protocol.md)，先靠人工轻调度 + 现成 CLI 跑通 5 个工单；
 3. **哪里最费劲再自动化哪里**：等真正出现高频痛点（每天转回复、合盖断联、漏看对方留言），再按 [02-architecture-blueprint.md](./02-architecture-blueprint.md) 补上云端网关与 3 色飞书雷达卡片。
