@@ -1,0 +1,13 @@
+{
+  "name": "ai-office-workbench",
+  "displayName": "AI 办公工作台（团队协作与防失忆）",
+  "version": "2.0.0",
+  "description": "面向非技术办公与业务团队的一站式 AI 工作台技能：角色摸底建站、自动补齐办公三件套与飞书扫码连接、看全局/派活/无痛换班，以及按岗位分级的无感团队协同。",
+  "homepage": "https://github.com/0x7854/ai-collab-playbook",
+  "repository": "https://github.com/0x7854/ai-collab-playbook",
+  "suggestedPrompts": [
+    "帮我初始化个人 AI 办公工作台（先聊清我的岗位和日常工作）",
+    "看全局：汇总今天最该先抓的几件事和待办卡点",
+    "换班收尾：把今天定的结论落盘并给我下一窗口接棒开场白"
+  ]
+}

@@ -1,7 +1,7 @@
 # 05 · 纯单机零服务器极简版（单人 / 教研 / 业务工作流起步指南）
 
 > **适用人群**：不需要自建云端网关、也不需要用命令行/无头 CLI，只想在本地 AI 编程或对话桌面端（如 Antigravity / Cursor / Claude / Gemini 等）把多条工作线管得井井有条的业务、教研或内容负责人。  
-> **配套进阶指南与直接可用模板**：读完本页后，强烈建议配合 [06-context-hygiene-and-project-mgmt.md](./06-context-hygiene-and-project-mgmt.md)（防长线程上下文腐烂实战）和 [templates/](./templates/README.md)（可直接照抄的极简模板包）一起使用。
+> **配套进阶指南与直接可用模板**：读完本页后，强烈建议配合 [06-context-hygiene-and-project-mgmt.md](./06-context-hygiene-and-project-mgmt.md)（防长线程上下文腐烂实战）和 [templates/](../../skills/ai-office-workbench/templates/)（可直接照抄的极简模板包）一起使用。
 
 ---
 
