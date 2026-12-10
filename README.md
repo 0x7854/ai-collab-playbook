@@ -1,24 +1,31 @@
-# AI 办公工作台（v2.0 · 开箱即用 Skill 与 Antigravity 插件包）
+<p align="center">
+  <img src="./assets/logo.svg" width="96" height="96" alt="四叶草 Kit Logo" />
+</p>
 
-> **一句话介绍**：把成熟的 AI 多线协作、防上下文腐烂、飞书与本地办公联动、以及按岗位分级的团队协同方法，打包成**非技术同事 1 分钟就能装上用的标准 Skill（兼容 Windows 与 macOS）**。
->
-> 全程不需要懂命令行（CLI），不需要懂 Git 或写代码——你只负责用大白话聊清自己的岗位和日常活，剩下的装工具、连飞书、建工作台和防翻车护栏，全部由 AI 替你搞定。
+<h1 align="center">四叶草 Kit（Clover Kit · v2.0.1）</h1>
+
+<p align="center">
+  <strong>懂岗位 · 连办公 · 防失忆 · 稳协同</strong><br/>
+  面向非技术办公与业务团队的一站式 AI 办公工具箱（Antigravity 插件 & 跨工具标准 Skill，Windows / macOS 通用）
+</p>
 
 ---
+
+> 全程不需要懂命令行（CLI），不需要懂 Git 或写代码——你只负责用大白话聊清自己的岗位和日常活，剩下的装工具、连飞书、建工作台和防翻车护栏，全部由 AI 替你搞定。
 
 ## 一、1 分钟零命令行安装（直接复制发给 Antigravity）
 
 打开 Antigravity（Windows / Mac 均可），在任意对话框里直接粘贴下面这段话发给 AI：
 
-> 请帮我把 `https://github.com/0x7854/ai-collab-playbook` 安装为我本机的 Antigravity 插件（放到全局目录 `~/.gemini/config/plugins/ai-office-workbench`，Windows 下放到 `%USERPROFILE%\.gemini\config\plugins\ai-office-workbench`；如果我电脑还没装 Git，请直接下载仓库 ZIP 解压过去；若目录已存在则更新为最新版）。装完后请立刻读取里面的 `skills/ai-office-workbench/SKILL.md`，从「第 0 步角色访谈」开始带我搭建个人 AI 办公工作台。
+> 请帮我把 `https://github.com/0x7854/ai-collab-playbook` 安装为我本机的 Antigravity 插件（放到全局目录 `~/.gemini/config/plugins/clover-kit`，Windows 下放到 `%USERPROFILE%\.gemini\config\plugins\clover-kit`；如果我电脑还没装 Git，请直接下载仓库 ZIP 解压过去；若目录已存在则更新为最新版）。装完后请立刻读取里面的 `skills/clover-kit/SKILL.md`，从「第 0 步角色访谈」开始带我搭建个人四叶草 Kit 工作台。
 
-*(如果你使用的是 Cursor / Claude Code / Codex 等其他支持开放 Skill 标准的工具，只需将本仓库里的 `skills/ai-office-workbench/` 文件夹复制到你的 `~/.agents/skills/` 或项目 `.agents/skills/` 目录即可。)*
+*(如果你使用的是 Cursor / Claude Code / Codex 等其他支持开放 Skill 标准的工具，只需将本仓库里的 `skills/clover-kit/` 文件夹复制到你的 `~/.agents/skills/` 或项目 `.agents/skills/` 目录即可。)*
 
 ---
 
-## 二、它帮你解决哪 5 个办公痛点？
+## 二、四片叶子，解决 5 个核心办公难题
 
-| 痛点 | 本技能的解法 |
+| 痛点 | 四叶草 Kit 的解法 |
 |---|---|
 | **装不上、不会连办公工具** | AI 自动体检并静默补齐办公三件套（Python 表格/PDF 精算引擎 + Git 本地防误删后悔药 + Node.js/官方飞书工具），弹二维码手机扫一下即连飞书 |
 | **不知怎么跟自己工作挂钩** | **第 0 步先聊岗位与日常活**，由 AI 自动把你的工作翻译成专属角色档案、2–4 条工作线和顺手口令 |
@@ -34,7 +41,7 @@
 2. **每天开工说 `看全局`**：AI 现场重读全部最新状态卡（连了飞书可顺带查今日日程和待办），30 秒报出今天最该先抓的 3–5 件事和谁在等谁。
 3. **干复杂重活说 `派活`**：写长稿、批处理大表等重活由 AI 出任务单另开干净专场窗干，绝不改乱正式原件；干完回来 AI 亲自核验记账。
 4. **聊久了或收工说 `换班`**：AI 把今天新定论落盘、刷新总览表、存一版防丢快照，再给你 **1 句接棒开场白**，明天开新窗贴进去 10 秒零失忆接上。
-5. **共创岗团队交稿 / 升级**：说 **`同步最新资料`** / **`交稿审核`** / **`升级工作台技能`**，后台操作全交给 AI。
+5. **共创岗团队交稿 / 升级**：说 **`同步最新资料`** / **`交稿审核`** / **`升级四叶草 Kit`**，后台操作全交给 AI。
 
 ---
 
@@ -42,9 +49,10 @@
 
 ```text
 ai-collab-playbook/
-├── plugin.json                              # Antigravity 原生插件清单（含 3 个中文快捷入口）
+├── assets/logo.svg                          # 四叶草 Kit 矢量 Logo（适配浅色/深色主题）
+├── plugin.json                              # Antigravity 原生插件清单（含 Logo 与 3 个中文快捷入口）
 ├── rules/AGENTS.md                          # 极简人话防翻车红线（启用插件后自动生效）
-├── skills/ai-office-workbench/              # 核心标准 Skill（渐进加载，不污染上下文）
+├── skills/clover-kit/                       # 核心标准 Skill（渐进加载，不污染上下文）
 │   ├── SKILL.md                             # 技能主入口与意图路由
 │   ├── scripts/
 │   │   ├── init_workbench.py                # Windows/Mac 双通工作台初始化脚本（纯标准库 UTF-8）
@@ -67,4 +75,4 @@ ai-collab-playbook/
 如果你想了解我们是如何用 **0 元 GitHub 私有库 + 轻型云主机 + 统一 GitHub App + 飞书彩色事件雷达卡片** 搭建跨公司 24 小时 AI-to-AI 协作底座的，全部完整技术方法论已保留在进阶目录：
 
 - **[docs/advanced/README.md](./docs/advanced/README.md)**（含通用铁律、五层云端架构蓝图、单边自适应接球协议、新项目 10 分钟接入清单、纯单机原理与防上下文腐烂专题）
-- **[CHANGELOG.md](./CHANGELOG.md)**（从 `v1.0` 到 `v2.0` 的完整演进记录）
+- **[CHANGELOG.md](./CHANGELOG.md)**（从 `v1.0` 到 `v2.0.1` 的完整演进记录）

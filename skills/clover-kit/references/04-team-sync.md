@@ -37,10 +37,10 @@
 
 ---
 
-## 三、口令 C：「升级工作台技能」（同步团队最新方法论）
+## 三、口令 C：「升级四叶草 Kit」（同步团队最新方法论）
 
-当用户说「升级工作台」「更新一下这个技能」时：
-1. 定位当前技能或插件的安装目录（常见位置：`~/.gemini/config/plugins/ai-office-workbench` 或 `~/.agents/skills/ai-office-workbench`，Windows 下把 `~` 替换为 `%USERPROFILE%`）。
+当用户说「升级四叶草」「升级工作台」「更新一下这个技能」时：
+1. 定位当前技能或插件的安装目录（常见位置：`~/.gemini/config/plugins/clover-kit` 或 `~/.agents/skills/clover-kit`，兼容旧目录 `ai-office-workbench`；Windows 下把 `~` 替换为 `%USERPROFILE%`）。
 2. **如果该目录本身是一个 Git 仓库**：
    - 执行 `git pull --ff-only` 拉取最新版。
 3. **如果是直接下载解压安装的非 Git 目录**：

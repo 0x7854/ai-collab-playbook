@@ -93,7 +93,7 @@ def main() -> int:
         warnings.append(f"`.agents/state/decisions.md` 已有 {len(decisions)} 条（建议只留最近 5–8 条，其余移入 `archive/decisions_archive.md`）。")
 
     out: list[str] = [
-        "# 我的 AI 办公工作台 · 全局总览",
+        "# 四叶草 Kit · 个人 AI 办公工作台总览",
         "",
         f"> **自动刷新时间**：{now_str} ｜ **日常三口令**：`看全局` · `派活` · `换班`",
         "> 本文件由 `refresh_dashboard.py` 自动汇总生成，请勿手改；更新进度请改 `.agents/state/` 下的对应卡片。",

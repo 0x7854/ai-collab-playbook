@@ -125,7 +125,7 @@ def main() -> int:
 """
     write_safe(root / "constitution" / "profile.md", profile_content, args.force, created, skipped)
 
-    agents_content = f"""# {args.owner}的 AI 办公工作台 · 总控规则
+    agents_content = f"""# {args.owner}的四叶草 Kit 工作台 · 总控规则
 
 > 本文件每次开新窗口自动加载，请严控在 **60 行以内**；具体进度只写 `.agents/state/`，不堆在这里。
 
@@ -156,7 +156,7 @@ def main() -> int:
 
 > 超出 8 条时，将最早条目移入 `archive/decisions_archive.md`，保持清爽。
 
-- **{today}｜启用个人 AI 办公工作台**：完成岗位角色建档与工作线拆分，后续统一用「看全局 / 派活 / 换班」管理多线工作。
+- **{today}｜启用四叶草 Kit 办公工作台**：完成岗位角色建档与工作线拆分，后续统一用「看全局 / 派活 / 换班」管理多线工作。
 """
     write_safe(root / ".agents" / "state" / "decisions.md", decisions_content, args.force, created, skipped)
 

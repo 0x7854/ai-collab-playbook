@@ -1,20 +1,21 @@
 ---
-name: ai-office-workbench
+name: clover-kit
 description: >-
-  Use this skill for non-technical office and business team members to set up
-  and operate their personal AI office workbench in Antigravity (Windows and
-  macOS). Activate when the user asks to initialize or build their AI workbench
-  ("初始化工作台", "帮我搭工作台", "刚装好怎么用"), connect Feishu or check
-  local office tools ("连飞书", "装环境", "底座体检"), run daily coordination
-  commands ("看全局", "刷新态势", "今天先做啥", "派活", "开专场", "验收",
-  "换班", "收尾"), handle Feishu docs/tables or batch Excel/PDF/Word tasks
-  safely, sync or submit work to a shared team repo ("同步最新资料", "交稿审核"),
-  or upgrade this skill ("升级工作台").
+  四叶草 Kit（Clover Kit）— Use this skill for non-technical office and business
+  team members to set up and operate their personal AI office workbench in
+  Antigravity (Windows and macOS). Activate when the user asks to initialize or
+  build their workbench ("初始化四叶草", "初始化工作台", "帮我搭工作台",
+  "刚装好怎么用"), connect Feishu or check local office tools ("连飞书",
+  "装环境", "底座体检"), run daily coordination commands ("看全局", "刷新态势",
+  "今天先做啥", "派活", "开专场", "验收", "换班", "收尾"), handle Feishu
+  docs/tables or batch Excel/PDF/Word tasks safely, sync or submit work to a
+  shared team repo ("同步最新资料", "交稿审核"), or upgrade this skill
+  ("升级四叶草", "升级工作台").
 ---
 
-# AI 办公工作台（ai-office-workbench）
+# 四叶草 Kit（clover-kit）
 
-本技能把完整的「个人 AI 中枢 + 防上下文腐烂 + 办公工具联动 + 团队无感协同」封装为纯大白话体验，**Windows 与 macOS 通用**。
+**懂岗位 · 连办公 · 防失忆 · 稳协同** — 本技能把完整的「个人 AI 中枢 + 防上下文腐烂 + 办公工具联动 + 团队无感协同」封装为纯大白话体验，**Windows 与 macOS 通用**。
 
 ## 核心工作纪律（给 AI 自己看）
 

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="24" y1="24" x2="232" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="52%" stop-color="#11253B"/>
+      <stop offset="100%" stop-color="#0B3538"/>
+    </linearGradient>
+    <radialGradient id="glowMint" cx="0.32" cy="0.30" r="0.52">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowSky" cx="0.72" cy="0.28" r="0.48">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leafTopLeft" x1="128" y1="52" x2="128" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="leafTopRight" x1="128" y1="52" x2="128" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="leafBottomLeft" x1="128" y1="52" x2="128" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="leafBottomRight" x1="128" y1="52" x2="128" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="24" y1="24" x2="232" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="stemGrad" x1="128" y1="130" x2="148" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 10% baked-in margin: rounded squircle 24..232 -->
+  <rect x="24" y="24" width="208" height="208" rx="48" fill="url(#bgGrad)"/>
+  <rect x="24" y="24" width="208" height="208" rx="48" fill="url(#glowMint)"/>
+  <rect x="24" y="24" width="208" height="208" rx="48" fill="url(#glowSky)"/>
+  <rect x="25.5" y="25.5" width="205" height="205" rx="46.5" stroke="url(#borderGlow)" stroke-width="3"/>
+
+  <!-- Stem placed cleanly BEHIND the leaves -->
+  <path d="M128 134 C127 166 132 188 143 205" stroke="url(#stemGrad)" stroke-width="6.5" stroke-linecap="round"/>
+
+  <!-- 4 Geometric Heart-Clover Leaves (slightly shifted up to y=122 to balance stem visually) -->
+  <!-- Leaf 1: Top-Left (懂岗位) -->
+  <g transform="translate(0,-4) rotate(-45 128 128)">
+    <path d="M128 122 C110 108 92 86 98 66 C103 50 120 49 128 62 C136 49 153 50 158 66 C164 86 146 108 128 122 Z" fill="url(#leafTopLeft)"/>
+  </g>
+
+  <!-- Leaf 2: Top-Right (连办公 · AI Cobalt Accent) -->
+  <g transform="translate(0,-4) rotate(45 128 128)">
+    <path d="M128 122 C110 108 92 86 98 66 C103 50 120 49 128 62 C136 49 153 50 158 66 C164 86 146 108 128 122 Z" fill="url(#leafTopRight)"/>
+  </g>
+
+  <!-- Leaf 3: Bottom-Left (防失忆) -->
+  <g transform="translate(0,-4) rotate(-135 128 128)">
+    <path d="M128 122 C110 108 92 86 98 66 C103 50 120 49 128 62 C136 49 153 50 158 66 C164 86 146 108 128 122 Z" fill="url(#leafBottomLeft)"/>
+  </g>
+
+  <!-- Leaf 4: Bottom-Right (稳协同) -->
+  <g transform="translate(0,-4) rotate(135 128 128)">
+    <path d="M128 122 C110 108 92 86 98 66 C103 50 120 49 128 62 C136 49 153 50 158 66 C164 86 146 108 128 122 Z" fill="url(#leafBottomRight)"/>
+  </g>
+
+  <!-- Central AI Sparkle Star -->
+  <g transform="translate(0,-4)">
+    <path d="M128 111 L132.4 123.6 L145 128 L132.4 132.4 L128 145 L123.6 132.4 L111 128 L123.6 123.6 Z" fill="#FFFFFF"/>
+  </g>
+</svg>
