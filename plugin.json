@@ -1,7 +1,7 @@
 {
   "name": "clover-kit",
   "displayName": "四叶草 Kit（Clover Kit）",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "四叶草 Kit：面向非技术办公与业务团队的一站式 AI 办公工具箱（懂岗位、连办公、防失忆、稳协同），Windows 与 macOS 通用。",
   "logo": "assets/logo.svg",
   "homepage": "https://github.com/0x7854/ai-collab-playbook",
